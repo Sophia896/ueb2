@@ -34,7 +34,7 @@ public class H1_Main {
 		System.out.println("MonEingang " + monEingang);
 		System.out.println("Rating " + rating);
 		System.out.println("Warnhinweis " + warnhinweis);
-		System.out.println("Nagativ " + negativ);
+		System.out.println("Negativ " + negativ);
 		
 	}
 }
